@@ -1,0 +1,84 @@
+body {
+    background-color: #f0f0f085;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 20px;
+    padding: 20px;
+}
+
+div {
+    border: 1px solid black;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 12px;
+    animation: fadeIn 1s ease-in-out;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    transform: traslateZ(0);
+    cursor: pointer;
+    background-color: rgba(220, 220, 220, 0.5);
+}
+div:hover {
+    transform: scale(1.015);
+    box-shadow: 0 7px 14px rgba(0, 0, 0, 0.35);
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1.2; }
+}
+
+h1 {
+    size: 16px;
+    border: 2px dotted gray;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 24px;
+    background-color: lightgray;
+    text-align: center;
+    color: darkblue;
+    font-family: 'Arial', sans-serif;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    transform: matrix(0);
+    cursor: pointer;
+    animation: popIn 2s ease-in-out;
+    animation-iteration-count: infinite;
+}
+@keyframes popIn {
+    from {
+        transform: scale(0.97);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+h1:hover {
+    border-radius: 12px;
+    transform: scale(1.031);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.35);
+    
+}
+
+form {
+    font-family: 'Verdana', sans-serif;
+    font-size: 16px;
+    color: #333;
+    line-height: 1.5;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    margin-top: 10px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+form:hover {
+    background-color: #f9f9f983;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transform: scale(1.0158);
+}
+.h2 {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgb(0, 0, 0);
+    margin-bottom: 20px;
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arkusz 01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+</html>
+<body>
+    <div>
+    <menu>
+        <a href="https://github.com/Kyatomochia" style="color: rgb(0, 0, 0);">Mój GitHub</a>
+        <a href="https://classroom.google.com/h" style="float: right; color: rgb(0, 0, 0);">Classroom</a>
+    </menu>
+    <h2 style="text-align: center;" id="h2">Formularzy z Arkuszu</h1>
+    <div>
+    <h1>Arkusz 01</h1>
+    <h3>Dodaj grę</h3>
+    <form>
+        <label for="nazwa">Nazwa gry: </label><br>
+        <input type="text" name="nazwa" id="nazwa"><br>
+        <label for ="opis">Opis:</label><br>
+        <textarea name="opis" id="opis" cols="30" rows="10"></textarea><br>
+        <label for="cena">Cena:</label><br>
+        <input type="number" name="cena" id="cena"><br>
+        <label for="zdjecie">Zdjęcie: </label><br>
+        <input type="file" name="zdjecie" id="zdjecie"><br><br>
+
+        <input type="submit" value="Dodaj grę"><br><br>
+        <label for="pokaz">Pokaż opis: </label><br>
+        <input type="text" name="pokaz" id="pokaz">
+    </form>
+    </div><br>
+    <div style="text-align: center;">
+    <h1>Arkusz 02</h1>
+    <form>
+        <h2>Moje Zadania</h2>
+        <input type="text" name="szukaj" id="szukaj" placeholder="Dodaj Zadanie....">
+        <input type="submit" value="Dodaj">
+    </form>
+    </div><br>
+    <div>
+        <h1>Arkusz 04</h1>
+        <form>
+            <label for="zadanie">Zadanie do wykonania: </label>
+            <input type="text" name="zadanie" id="zadanie"><br>
+            <label for="data">Data realizacji: </label>
+            <input type="date" name="data" id="data">
+            <input type="submit" value="Dodaj">
+        </form>
+    </div><br>
+    <div>
+        <h1>Arkusz 05</h1>
+        <h2><strong>Zamówienie</strong></h2>
+        <form>
+            <label for="plik">Wybierz obraz: </label>
+            <input type="file" name="plik" id="plik" accept="image/*"><br>
+            <label for="kopii">Liczba kopii: </label>
+            <input type="number" name="kopii" id="kopii"><br><br>
+
+            <input type="radio" name="papier" id="papier">Papier błyszczący<br><br>
+            <input type="radio" name="papier2" id="papier2">Papier matowy<br>
+            <input type="submit" value="Dodaj do koszyka">
+        </form>
+    </div><br>
+    <div>
+        <h1>Arkusz 06</h1>
+        <form>
+            <h3>Liryka</h3>
+            <select name="poeta" id="poeta">
+                <option value="mickiewicz">Adam Mickiewicz</option>
+                <option value="słowacki">Juliusz Słowacki</option>
+                <option value="norwid">Cyprian Kamil Norwid</option>
+                </select>
+                <input type="submit" value="Rezerwuj">
+            <h3>Epika</h3>
+            <select name="pisarz" id="pisarz">
+                <option value="sienkiewicz">Henryk Sienkiewicz</option>
+                <option value="prus">Bolesław Prus</option>
+                <option value="orzeszkowa">Eliza Orzeszkowa</option>
+            </select>
+            <input type="submit" value="Rezerwuj">
+            <h3>Dramat</h3>
+            <select name="dramatopisarz" id="dramatopisarz">
+                <option value="wyspiański">Stanisław Wyspiański</option>
+                <option value="krasiński">Zygmunt Krasiński</option>
+                <option value="fredro">Aleksander Fredro</option>
+            </select>
+            <input type="submit" value="Rezerwuj">
+        </form>
+    </div><br>
+    <div>
+        <h1>Arkusz 07</h1>
+        <form>
+            <h2>Twój cel wyprawy</h2>
+            <p>Miejsce wycieczki</p>
+            <select name="miejsce" id="miejsce1">
+                <option value="góry">Góry</option>
+                <option value="morze">Morze</option>
+                <option value="jeziora">Jeziora</option>
+                <option value="miasto">Miasto</option>
+            </select>
+            <label for="dorosle">Liczba dorosłych?</label><br>
+            <input type="number" name="dorosle" id="dorosle"><br>
+            <label for="dzieci">Liczba dzieci?</label><br>
+            <input type="number" name="dzieci" id="dzieci"><br>
+            <label for="termin">Termin</label><br>
+            <input type="date" name="termin" id="termin"><br>
+            <input type="submit" value="Symulacja ceny"><br><br>
+            <h3>Koszt wycieczki</h3>
+        </form>
+    </div><br>
+    <div>
+        <h1>Arkusz 08</h1>
+        <form>
+            <h3>Baza Smoków</h3>
+            <select name="miejsce2" id="miejsce2">
+                <option value="Armenia">Armenia</option>
+                <option value="USA">USA</option>
+                <option value="Germany">Germany</option>
+                <option value="Bułgaria">Bułgaria</option>
+                </select>
+            <input type="submit" value="Szukaj">
+        </form>
+    </div><br>
+    <div>
+        <h1>Arkusz 09</h1>
+        <form>
+            <h2>Dla klientów</h2><br>
+            <label for="klient">Ilu co najmniej pracowników potrzebujesz?</label><br>
+            <input type="number" name="klient" id="klient">
+            <input type="submit" value="Szukaj firm">
+            <h2>Dla wykonawców</h2><br>
+            <select name="Darlowo" id="Darlowo">
+                <option value="Darlowo">Darłowo</option>
+                <option value="Słupsk">Słupsk</option>
+                <option value="Koszalin">Koszalin</option>
+                <option value="Szczecin">Szczecin</option>
+            </select><br>
+            <input type="radio" name="mal" id="mal">malowanie<br>
+            <input type="radio" name="gip" id="gip">gipsowanie<br>
+            <input type="submit" value="Szukaj klientów">
+        </form>
+    </div><br>
+    <div style="text-align: center;" style="margin-top: 20px;">
+        <h1>Arkusz 10</h1>
+        <form>
+            <h2>Zapisy na kursy</h2><br>
+            <label for="imie">Imię </label><br>
+            <input type="text" name="imie" id="imie" required><br>
+            <label for="nazwisko">Nazwisko </label><br>
+            <input type="text" name="nazwisko" id="nazwisko" required><br>
+            <label for="wiek">Wiek </label><br>
+            <input type="number" name="wiek" id="wiek" required><br>
+            <label for="kurs">Rodzaj kursu</label><br>
+            <select name="kurs" id="kurs" required>
+                <option value="językowy">Językowy</option>
+                <option value="programowania">Programowania</option>
+                <option value="grafiki">Grafiki</option>
+            </select><br>
+            <input type="submit" value="Dodaj dane">
+            <p>Wprowadż wystkie dane</p>
+        </form>
+    </div>
+    </div>
+</body>
